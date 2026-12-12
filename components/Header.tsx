@@ -90,13 +90,8 @@ const Header: React.FC = () => (
           <p className="mt-1.5 text-[15.5px] leading-[1.6] text-anthropic-text">
             I am applying to PhD programs to work on AI alignment and safety. If my work fits your
             group, I would be glad to talk. Here is my{' '}
-            <a
-              href="/research_statement.pdf"
-              target="_blank"
-              rel="noreferrer"
-              className="text-anthropic-accent underline underline-offset-2 decoration-anthropic-accent/40 hover:decoration-anthropic-accent"
-            >
-              research statement
+            <a href="/cv.pdf" target="_blank" rel="noreferrer" className={bioLink}>
+              CV
             </a>
             .
           </p>

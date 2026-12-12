@@ -1,12 +1,12 @@
 import React from 'react';
 
 const linkClass =
-  'underline underline-offset-2 decoration-anthropic-text/35 hover:decoration-anthropic-text transition-colors';
+  'text-anthropic-accent underline underline-offset-2 decoration-anthropic-accent/40 hover:decoration-anthropic-accent transition-colors';
 
 /** The research tab: the statement in a few sentences, with the full text as a PDF. */
 const Research: React.FC = () => (
   <div className="animate-fade-in pt-7 pb-14 text-anthropic-text">
-    <div className="space-y-4 text-base font-sans leading-relaxed">
+    <div className="space-y-4 text-[16.5px] font-sans leading-[1.65]">
       <p>
         I work on reward hacking in large language models, also called specification gaming: a
         model earns a high reward in a way nobody intended, without solving the task, such as a

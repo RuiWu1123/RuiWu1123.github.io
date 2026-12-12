@@ -14,9 +14,10 @@
         theme: {
           extend: {
             colors: {
-              'anthropic-bg': '#FFFFFF', // Page background
+              'anthropic-bg': '#FBF9F5', // Page background: warm off-white
               'anthropic-text': '#191919', // Soft black
-              'anthropic-accent': '#191919', // No accent colour: links are marked by underline, not hue
+              'anthropic-accent': '#B4552D', // One accent, a muted terracotta: links, the active tab, the notice
+              'anthropic-tint': '#F4EBE1', // Soft fill behind the notice
               'anthropic-stone': '#E8E8E8', // Neutral rule / fill
               'anthropic-gray': '#191919', // Same ink as body text; tints come from opacity
               'anthropic-leaf': '#8DA399', // Muted Sage Green
@@ -54,7 +55,7 @@
     </script>
     <style>
       body {
-        background-color: #FFFFFF;
+        background-color: #FBF9F5;
         color: #191919;
       }
       /* Custom scrollbar for a cleaner look */
@@ -62,7 +63,7 @@
         width: 8px;
       }
       ::-webkit-scrollbar-track {
-        background: #FFFFFF;
+        background: #FBF9F5;
       }
       ::-webkit-scrollbar-thumb {
         background: #D8D8D8;

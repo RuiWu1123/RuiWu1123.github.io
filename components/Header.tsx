@@ -43,8 +43,8 @@ const TABS = [
 const Header: React.FC = () => (
   <header className="pt-10">
     <div className="flex flex-col sm:flex-row gap-x-10 gap-y-6">
-      <div className="w-[210px] shrink-0 mx-auto sm:mx-0">
-        <div className="h-10 flex items-center gap-4">
+      <div className="w-[240px] shrink-0 mx-auto sm:mx-0">
+        <div className="h-11 px-1 flex items-center justify-between">
           {icons.map(({ label, href, path }) => (
             <a
               key={label}
@@ -53,30 +53,30 @@ const Header: React.FC = () => (
               rel="noreferrer"
               aria-label={label}
               title={label}
-              className="text-anthropic-text/75 hover:text-anthropic-text transition-colors"
+              className="text-anthropic-text/80 hover:text-anthropic-accent transition-colors"
             >
-              <svg viewBox="0 0 24 24" className="w-[22px] h-[22px]" fill="currentColor" aria-hidden="true">
+              <svg viewBox="0 0 24 24" className="w-[26px] h-[26px]" fill="currentColor" aria-hidden="true">
                 {path}
               </svg>
             </a>
           ))}
         </div>
-        <img src="/portrait.jpg" alt="Rui Wu" className="mt-2 w-[210px] h-[210px] rounded-md object-cover object-[50%_18%]" />
-        <p className="mt-2 text-[13px] font-sans italic text-anthropic-text/75 text-center">By the sea.</p>
+        <img src="/portrait.jpg" alt="Rui Wu with his cat" className="mt-2 w-[240px] h-[240px] rounded-lg object-cover" />
+        <p className="mt-2 text-[14px] font-sans italic text-anthropic-text/75 text-center">Chilling with my cat at home.</p>
       </div>
 
       <div className="min-w-0 flex-1">
-        <h1 className="min-h-10 flex items-center text-[26px] sm:text-[28px] font-serif leading-tight text-anthropic-text">
+        <h1 className="min-h-11 flex items-center text-[28px] sm:text-[32px] font-serif leading-tight text-anthropic-text">
           Hi, I&apos;m Rui Wu, you can call me Kris.
         </h1>
-        <p className="mt-4 text-base font-sans text-anthropic-text leading-relaxed">
+        <p className="mt-3 text-[16.5px] font-sans text-anthropic-text leading-[1.65]">
           I&apos;m a senior undergraduate in Computer Science at Rutgers University&ndash;New
           Brunswick, working on AI alignment with{' '}
           <a
             href="https://www.ruixiangtang.net/"
             target="_blank"
             rel="noreferrer"
-            className="underline underline-offset-2 decoration-anthropic-text/35 hover:decoration-anthropic-text"
+            className="text-anthropic-accent underline underline-offset-2 decoration-anthropic-accent/40 hover:decoration-anthropic-accent"
           >
             Ruixiang Tang
           </a>
@@ -84,10 +84,27 @@ const Header: React.FC = () => (
           reinforcement learning, how to train models that stay aligned when the reward is
           imperfect, and how to monitor and measure it.
         </p>
+
+        <div className="mt-5 rounded-lg border-l-4 border-anthropic-accent bg-anthropic-tint px-5 py-4 font-sans">
+          <p className="text-[19px] font-serif text-anthropic-accent leading-snug">Looking for PhD opportunities</p>
+          <p className="mt-1.5 text-[15.5px] leading-[1.6] text-anthropic-text">
+            I am applying to PhD programs to work on AI alignment and safety. If my work fits your
+            group, I would be glad to talk. Here is my{' '}
+            <a
+              href="/research_statement.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="text-anthropic-accent underline underline-offset-2 decoration-anthropic-accent/40 hover:decoration-anthropic-accent"
+            >
+              research statement
+            </a>
+            .
+          </p>
+        </div>
       </div>
     </div>
 
-    <nav className="mt-8 flex gap-x-8 border-b border-anthropic-text/15 text-[15px] font-serif">
+    <nav className="mt-9 flex gap-x-9 border-b border-anthropic-text/15 text-[17px] font-serif">
       {TABS.map(({ to, label }) => (
         <NavLink
           key={to}
@@ -96,8 +113,8 @@ const Header: React.FC = () => (
           className={({ isActive }) =>
             `-mb-px pb-2 border-b-2 transition-colors ${
               isActive
-                ? 'border-anthropic-text text-anthropic-text'
-                : 'border-transparent text-anthropic-text/60 hover:text-anthropic-text'
+                ? 'border-anthropic-accent text-anthropic-accent'
+                : 'border-transparent text-anthropic-text/65 hover:text-anthropic-text'
             }`
           }
         >

@@ -4,7 +4,7 @@ import React from 'react';
 const SERVICE: { role: string; where: string }[] = [];
 
 const Service: React.FC = () => (
-  <div className="animate-fade-in pt-7 pb-14 text-base font-sans text-anthropic-text">
+  <div className="animate-fade-in pt-7 pb-14 text-[16.5px] font-sans text-anthropic-text">
     {SERVICE.length === 0 ? (
       <p className="text-anthropic-text/70">[two service entries to be added]</p>
     ) : (

@@ -83,7 +83,7 @@ const Header: React.FC = () => (
             Hongyi Wang
           </a>
           . My research mainly focuses on AI alignment: I study how to read a model&apos;s own
-          signals, such as its internal representations and its reasoning, and use them to detect
+          signals, such as its internal representations and its reasoning, and use them to monitor
           and mitigate unsafe and misaligned behaviors.
         </p>
 

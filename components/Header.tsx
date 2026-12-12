@@ -89,11 +89,16 @@ const Header: React.FC = () => (
           below to see my research statement.
         </p>
 
-        <div className="mt-5 rounded-lg border-l-4 border-anthropic-accent bg-anthropic-tint px-5 py-4 font-sans">
-          <p className="text-[19px] font-serif text-anthropic-accent leading-snug">Looking for PhD opportunities</p>
-          <p className="mt-1.5 text-[15.5px] leading-[1.6] text-anthropic-text">
-            I am applying to PhD programs to work on AI alignment and safety. If my work fits your
-            group, I would be glad to talk. Here is my{' '}
+        <div className="mt-5 rounded-xl border border-anthropic-accent/45 bg-anthropic-tint/70 px-5 py-4 font-sans">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+            <span className="rounded-full bg-anthropic-accent px-2.5 py-[3px] text-[12.5px] font-sans text-white tracking-wide">
+              Fall 2027
+            </span>
+            <p className="text-[19px] font-serif text-anthropic-accent leading-snug">Looking for PhD opportunities</p>
+          </div>
+          <p className="mt-2 text-[15.5px] leading-[1.6] text-anthropic-text">
+            I am applying to PhD programs starting in Fall 2027, to work on AI alignment and safety.
+            If my work fits your group, I would be glad to talk. Here is my{' '}
             <a href="/cv.pdf" target="_blank" rel="noreferrer" className={bioLink}>
               CV
             </a>

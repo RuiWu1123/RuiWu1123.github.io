@@ -78,7 +78,11 @@ const Header: React.FC = () => (
           <a href="https://www.ruixiangtang.net/" target="_blank" rel="noreferrer" className={bioLink}>
             Ruixiang Tang
           </a>
-          , and working closely with Hongyi Wang. My research mainly focuses on AI alignment; click{' '}
+          , and working closely with{' '}
+          <a href="https://hwang595.github.io/" target="_blank" rel="noreferrer" className={bioLink}>
+            Hongyi Wang
+          </a>
+          . My research mainly focuses on AI alignment; click{' '}
           <NavLink to="/research" className={bioLink}>
             Research
           </NavLink>{' '}

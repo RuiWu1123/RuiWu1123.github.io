@@ -82,7 +82,9 @@ const Header: React.FC = () => (
           <a href="https://hwang595.github.io/" target="_blank" rel="noreferrer" className={bioLink}>
             Hongyi Wang
           </a>
-          . My research mainly focuses on AI alignment.
+          . My research mainly focuses on AI alignment: I study how to read a model&apos;s own
+          signals, such as its internal representations and its reasoning, and use them to detect
+          and mitigate unsafe and misaligned behaviors.
         </p>
 
         <div className="mt-5 rounded-xl border border-anthropic-accent/45 bg-anthropic-tint/70 px-5 py-4 font-sans">

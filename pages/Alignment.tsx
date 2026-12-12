@@ -18,10 +18,15 @@ const DIRECTIONS = [
   },
 ];
 
-/** The research tab: the statement in a few sentences, with the full text as a PDF. */
+/** The research tab: the statement's opening and its three directions, with the full text as a PDF. */
 const Research: React.FC = () => (
   <div className="animate-fade-in pt-7 pb-14 text-anthropic-text">
-    <h2 className="text-[20px] font-serif">Reading Misalignment from a Model&rsquo;s Own Signals</h2>
+    <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+      <h2 className="text-[20px] font-serif">Reading Misalignment from a Model&rsquo;s Own Signals</h2>
+      <a href="/research_statement.pdf" target="_blank" rel="noreferrer" className={`text-[15px] font-sans whitespace-nowrap ${linkClass}`}>
+        Full statement (PDF)
+      </a>
+    </div>
     <div className="mt-3 space-y-4 text-[16.5px] font-sans leading-[1.65]">
       <p>
         Unsafe and misaligned behaviors are learned in training and show in the model&rsquo;s own
@@ -30,18 +35,13 @@ const Research: React.FC = () => (
         itself, such as its internal representations and its reasoning. I group the uses of such
         signals into three kinds:
       </p>
-      <ul className="space-y-3">
+      <ol className="list-decimal pl-6 space-y-3 marker:text-anthropic-text/70">
         {DIRECTIONS.map((d) => (
-          <li key={d.title} className="border-l-2 border-anthropic-accent/50 pl-4">
-            <span className="font-serif text-anthropic-accent">{d.title}.</span> {d.text}
+          <li key={d.title}>
+            <span className="font-bold">{d.title}.</span> {d.text}
           </li>
         ))}
-      </ul>
-      <p>
-        <a href="/research_statement.pdf" target="_blank" rel="noreferrer" className={linkClass}>
-          Full research statement (PDF)
-        </a>
-      </p>
+      </ol>
     </div>
   </div>
 );

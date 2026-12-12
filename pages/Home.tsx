@@ -87,7 +87,7 @@ const Home: React.FC = () => (
       <div className="mt-9">
         <SectionTitle>Service</SectionTitle>
         <p className="mt-4 text-[16.5px] font-serif">Reviewer</p>
-        <ul className="mt-1 space-y-1 text-[14px] font-sans leading-[1.5] text-anthropic-text/85">
+        <ul className="mt-1.5 list-disc pl-5 space-y-1 text-[14px] font-sans leading-[1.5] text-anthropic-text/85 marker:text-anthropic-accent">
           {REVIEWING.map((v) => (
             <li key={v}>{v}</li>
           ))}

@@ -65,7 +65,7 @@ const Header: React.FC = () => (
           ))}
         </div>
         <img src="/portrait.jpg" alt="Rui Wu with his cat" className="mt-2 w-[240px] h-[240px] rounded-lg object-cover" />
-        <p className="mt-2 text-[14px] font-sans italic text-anthropic-text/75 text-center">Chilling with my cat at home.</p>
+        <p className="mt-2 text-[14px] font-sans italic text-anthropic-text/75 text-center">Chilling with my girl.</p>
       </div>
 
       <div className="min-w-0 flex-1">

@@ -6,15 +6,15 @@ const linkClass =
 const DIRECTIONS = [
   {
     title: 'Signals as training feedback',
-    text: 'Read signals during training and use them to adjust the data, reward or loss. My work so far is in post-training: a shortcut score read from hidden states, folded into the GRPO advantage, cut the reward-hacking rate from 99.9% to 24.9% on Phi-4-mini; a probe showed that models encode outcome risk their outputs do not use; and the model’s own safety reasoning chains served as a training signal. I will continue this and also explore pretraining.',
+    text: 'Read signals during training and use them to adjust the data, reward or loss of the existing training. In post-training, my work has used such signals as training feedback against reward hacking, used them to diagnose what safety training fails to teach, and used the model’s own reasoning chains as a training signal; I will continue this work and also explore pretraining.',
   },
   {
     title: 'Signals as a training target',
-    text: 'Train models so that their reasoning and self-reports better reflect what they actually do. I want to study where the supervision for this training comes from, and how far the monitorability it produces generalizes outside training.',
+    text: 'Train models so that their reasoning and self-reports better reflect what they actually do. Prior work shows that CoT monitorability can be improved through training and that models can be trained to report their own behavior; I want to study the supervision for this training and how far it generalizes.',
   },
   {
     title: 'Signals as monitors',
-    text: 'Use these signals to detect unsafe and misaligned behaviors during RL rollouts and in deployment. I want to study when monitors built on chain of thought and on representations fail, and how to combine them so that their blind spots cover each other.',
+    text: 'Use these signals to detect unsafe and misaligned behaviors. My work has already read signals of such behaviors from directions in representations and from probes; next I want to study when such monitors fail and how to combine them.',
   },
 ];
 
@@ -25,9 +25,10 @@ const Research: React.FC = () => (
     <div className="mt-3 space-y-4 text-[16.5px] font-sans leading-[1.65]">
       <p>
         Unsafe and misaligned behaviors are learned in training and show in the model&rsquo;s own
-        signals: information that comes from the model itself, such as its internal representations
-        and its reasoning. I study how to read these signals and use them to detect and mitigate
-        such behaviors, in three ways.
+        signals. I study how to read these signals and use them to detect and mitigate such
+        behaviors. By the model&rsquo;s own signals I mean information that comes from the model
+        itself, such as its internal representations and its reasoning. I group the uses of such
+        signals into three kinds:
       </p>
       <ul className="space-y-3">
         {DIRECTIONS.map((d) => (

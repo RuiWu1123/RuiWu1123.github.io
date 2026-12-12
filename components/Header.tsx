@@ -82,23 +82,20 @@ const Header: React.FC = () => (
           <a href="https://hwang595.github.io/" target="_blank" rel="noreferrer" className={bioLink}>
             Hongyi Wang
           </a>
-          . My research mainly focuses on AI alignment; click{' '}
+          . My research mainly focuses on AI alignment; my{' '}
           <NavLink to="/research" className={bioLink}>
-            Research
+            research statement
           </NavLink>{' '}
-          below to see my research statement.
+          has the details.
         </p>
 
         <div className="mt-5 rounded-xl border border-anthropic-accent/45 bg-anthropic-tint/70 px-5 py-4 font-sans">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-            <span className="rounded-full border border-anthropic-accent/50 bg-anthropic-bg px-2.5 py-[2px] text-[12.5px] font-sans text-anthropic-accent tracking-wide">
-              Fall 2027
-            </span>
-            <p className="text-[19px] font-serif text-anthropic-accent leading-snug">Looking for PhD opportunities</p>
-          </div>
-          <p className="mt-2 text-[15.5px] leading-[1.6] text-anthropic-text">
-            I am applying to PhD programs starting in Fall 2027, to work on AI alignment and safety.
-            If my work fits your group, I would be glad to talk. Here is my{' '}
+          <p className="text-[19px] font-serif text-anthropic-accent leading-snug">
+            Looking for Fall 2027 PhD opportunities
+          </p>
+          <p className="mt-1.5 text-[15.5px] leading-[1.6] text-anthropic-text">
+            I am applying to PhD programs to work on AI alignment and safety. If my work fits your
+            group, I would be glad to talk. Here is my{' '}
             <a href="/cv.pdf" target="_blank" rel="noreferrer" className={bioLink}>
               CV
             </a>

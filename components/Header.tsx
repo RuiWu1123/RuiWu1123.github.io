@@ -104,7 +104,7 @@ const Header: React.FC = () => (
             <a href="/cv.pdf" target="_blank" rel="noreferrer" className={bioLink}>
               CV
             </a>
-            ; my email is <span className="select-all whitespace-nowrap">{EMAIL}</span>.
+            .
           </p>
         </div>
       </div>

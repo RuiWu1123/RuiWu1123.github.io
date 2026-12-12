@@ -1,24 +1,17 @@
 import React, { Component, ErrorInfo, ReactNode } from 'react';
-import { HashRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
-import Navbar from './components/Navbar';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
+import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
-import Alignment from './pages/Alignment';
-
-// Scroll to top on route change
-const ScrollToTop = () => {
-  const { pathname } = useLocation();
-  React.useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
-  return null;
-};
+import Research from './pages/Alignment';
+import Blogs from './pages/Blogs';
+import Service from './pages/Service';
 
 const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
     <div className="min-h-screen flex flex-col font-sans text-anthropic-text bg-anthropic-bg selection:bg-anthropic-accent/20">
-      <Navbar />
-      <main className="flex-grow w-full max-w-[680px] mx-auto px-6">
+      <main className="flex-grow w-full max-w-[880px] mx-auto px-6">
+        <Header />
         {children}
       </main>
       <Footer />
@@ -70,11 +63,14 @@ const App: React.FC = () => {
   return (
     <ErrorBoundary>
       <HashRouter>
-        <ScrollToTop />
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/alignment" element={<Alignment />} />
+            <Route path="/research" element={<Research />} />
+            <Route path="/blogs" element={<Blogs />} />
+            <Route path="/service" element={<Service />} />
+            {/* The research statement's earlier address. */}
+            <Route path="/alignment" element={<Navigate to="/research" replace />} />
             {/* Any other address, including the retired blog pages, lands on home. */}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

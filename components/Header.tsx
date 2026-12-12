@@ -28,6 +28,9 @@ const icons: { label: string; href: string; path: React.ReactNode }[] = [
   },
 ];
 
+const bioLink =
+  'text-anthropic-accent underline underline-offset-2 decoration-anthropic-accent/40 hover:decoration-anthropic-accent';
+
 const TABS = [
   { to: '/', label: 'Home' },
   { to: '/research', label: 'Research' },
@@ -67,22 +70,19 @@ const Header: React.FC = () => (
 
       <div className="min-w-0 flex-1">
         <h1 className="min-h-11 flex items-center text-[28px] sm:text-[32px] font-serif leading-tight text-anthropic-text">
-          Hi, I&apos;m Rui Wu, you can call me Kris.
+          Hi, I&apos;m Kris (Rui) Wu.
         </h1>
         <p className="mt-3 text-[16.5px] font-sans text-anthropic-text leading-[1.65]">
-          I&apos;m a senior undergraduate in Computer Science at Rutgers University&ndash;New
-          Brunswick, working on AI alignment with{' '}
-          <a
-            href="https://www.ruixiangtang.net/"
-            target="_blank"
-            rel="noreferrer"
-            className="text-anthropic-accent underline underline-offset-2 decoration-anthropic-accent/40 hover:decoration-anthropic-accent"
-          >
+          I&apos;m a senior undergraduate in the Computer Science Department at Rutgers
+          University&ndash;New Brunswick. I&apos;m currently doing research with{' '}
+          <a href="https://www.ruixiangtang.net/" target="_blank" rel="noreferrer" className={bioLink}>
             Ruixiang Tang
           </a>
-          . Unsafe and misaligned behaviors are learned in training and show in a model&apos;s own
-          signals, such as its internal representations and its reasoning. I study how to read
-          these signals and use them to detect and mitigate such behaviors.
+          , and working closely with Hongyi Wang. My research mainly focuses on AI alignment; click{' '}
+          <NavLink to="/research" className={bioLink}>
+            Research
+          </NavLink>{' '}
+          below to see my research statement.
         </p>
 
         <div className="mt-5 rounded-lg border-l-4 border-anthropic-accent bg-anthropic-tint px-5 py-4 font-sans">

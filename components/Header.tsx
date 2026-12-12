@@ -80,9 +80,9 @@ const Header: React.FC = () => (
           >
             Ruixiang Tang
           </a>
-          . I study reward hacking in large language models: how it is acquired during
-          reinforcement learning, how to train models that stay aligned when the reward is
-          imperfect, and how to monitor and measure it.
+          . Unsafe and misaligned behaviors are learned in training and show in a model&apos;s own
+          signals, such as its internal representations and its reasoning. I study how to read
+          these signals and use them to detect and mitigate such behaviors.
         </p>
 
         <div className="mt-5 rounded-lg border-l-4 border-anthropic-accent bg-anthropic-tint px-5 py-4 font-sans">

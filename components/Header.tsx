@@ -82,11 +82,11 @@ const Header: React.FC = () => (
           <a href="https://hwang595.github.io/" target="_blank" rel="noreferrer" className={bioLink}>
             Hongyi Wang
           </a>
-          . My research mainly focuses on AI alignment; my{' '}
+          . My research mainly focuses on AI alignment (see my research statement in{' '}
           <NavLink to="/research" className={bioLink}>
-            research statement
+            Research
           </NavLink>{' '}
-          has the details.
+          below).
         </p>
 
         <div className="mt-5 rounded-xl border border-anthropic-accent/45 bg-anthropic-tint/70 px-5 py-4 font-sans">

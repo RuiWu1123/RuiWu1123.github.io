@@ -91,7 +91,7 @@ const Header: React.FC = () => (
 
         <div className="mt-5 rounded-xl border border-anthropic-accent/45 bg-anthropic-tint/70 px-5 py-4 font-sans">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-            <span className="rounded-full bg-anthropic-accent px-2.5 py-[3px] text-[12.5px] font-sans text-white tracking-wide">
+            <span className="rounded-full border border-anthropic-accent/50 bg-anthropic-bg px-2.5 py-[2px] text-[12.5px] font-sans text-anthropic-accent tracking-wide">
               Fall 2027
             </span>
             <p className="text-[19px] font-serif text-anthropic-accent leading-snug">Looking for PhD opportunities</p>

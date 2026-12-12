@@ -4,10 +4,8 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Research from './pages/Alignment';
-import Blogs from './pages/Blogs';
-import Service from './pages/Service';
 
-const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
     <div className="min-h-screen flex flex-col font-sans text-anthropic-text bg-anthropic-bg selection:bg-anthropic-accent/20">
       <main className="flex-grow w-full max-w-[960px] mx-auto px-6">
@@ -67,8 +65,6 @@ const App: React.FC = () => {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/research" element={<Research />} />
-            <Route path="/blogs" element={<Blogs />} />
-            <Route path="/service" element={<Service />} />
             {/* The research statement's earlier address. */}
             <Route path="/alignment" element={<Navigate to="/research" replace />} />
             {/* Any other address, including the retired blog pages, lands on home. */}

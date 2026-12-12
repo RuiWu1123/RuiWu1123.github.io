@@ -17,15 +17,20 @@ const AWARDS = [
   },
 ];
 
+const REVIEWING = ['ICLR 2027', 'ResponsibleFM Workshop @ NeurIPS 2025'];
+
 const SectionTitle: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <h2 className="text-[20px] font-serif text-anthropic-text">{children}</h2>
 );
 
-/** The first tab: selected publications on the left, selected awards on the right. */
+/** The first tab: selected publications on the left; awards and service on the right. */
 const Home: React.FC = () => (
   <div className="animate-fade-in pt-7 pb-14 flex flex-col md:flex-row gap-x-12 gap-y-9 text-anthropic-text">
     <section className="min-w-0 flex-1">
-      <SectionTitle>Selected Publications</SectionTitle>
+      <div className="flex items-baseline justify-between gap-4">
+        <SectionTitle>Selected Publications</SectionTitle>
+        <span className="text-[13px] font-sans text-anthropic-text/65">* equal contribution</span>
+      </div>
       <div className="mt-4 space-y-5">
         {PUBLICATIONS.map((pub) => (
           <div key={pub.id}>
@@ -36,14 +41,14 @@ const Home: React.FC = () => (
             </h3>
             <p className="mt-0.5 text-[14px] font-sans leading-[1.5] text-anthropic-text/85">
               {pub.authors.map((author, idx) => (
-                <span key={idx} className={author.includes('Rui Wu') ? 'font-bold text-anthropic-text' : ''}>
-                  {author}
+                <React.Fragment key={idx}>
+                  <span className={author.includes('Rui Wu') ? 'font-bold text-anthropic-text' : ''}>{author}</span>
                   {idx < pub.authors.length - 1 ? ', ' : ''}
-                </span>
+                </React.Fragment>
               ))}
             </p>
             <p className="mt-0.5 text-[14px] font-sans leading-[1.5]">
-              <span className="italic">{pub.venue}</span>
+              <span className="font-bold text-anthropic-accent">{pub.venue}</span>
               {pub.link && (
                 <>
                   {' · '}
@@ -78,6 +83,16 @@ const Home: React.FC = () => (
           </li>
         ))}
       </ul>
+
+      <div className="mt-9">
+        <SectionTitle>Service</SectionTitle>
+        <p className="mt-4 text-[16.5px] font-serif">Reviewer</p>
+        <ul className="mt-1 space-y-1 text-[14px] font-sans leading-[1.5] text-anthropic-text/85">
+          {REVIEWING.map((v) => (
+            <li key={v}>{v}</li>
+          ))}
+        </ul>
+      </div>
     </section>
   </div>
 );

@@ -1,14 +1,14 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { SOCIAL_LINKS } from '../constants';
+import { SCHOLAR_URL } from '../constants';
 
 const EMAIL = 'rw761@scarletmail.rutgers.edu';
 
-// Small monochrome marks for the four contact links.
+// Small monochrome marks for the five contact links.
 const icons: { label: string; href: string; path: React.ReactNode }[] = [
   {
     label: 'Google Scholar',
-    href: SOCIAL_LINKS.scholar,
+    href: SCHOLAR_URL,
     path: <path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />,
   },
   {

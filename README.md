@@ -4,9 +4,11 @@ My personal website. React + Vite, deployed to GitHub Pages by an Action on ever
 
 ## Layout
 
-- `pages/` — Home, Alignment, Blogs, Travel Gallery
-- `constants.ts` — publications, news, blog registry, alignment field news
-- `public/blogs/` — posts as `<id>.md` and `<id>.zh.md`, figures in `public/blogs/images/`
+- `components/Header.tsx` — the fixed top block: icons, photo, bio, PhD notice, tabs
+- `pages/` — the two tabs, Home and Research
+- `constants.ts` — the publication list
+- `public/` — photo, CV, research statement, fonts
+- `scripts/prerender.tsx` — writes the home page into `dist/index.html` after the build
 
 ## Local development
 

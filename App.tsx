@@ -3,7 +3,7 @@ import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
-import Research from './pages/Alignment';
+import Research from './pages/Research';
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
@@ -35,16 +35,16 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { hasError: boole
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen flex items-center justify-center bg-[#F4F3EF] text-[#191919] p-8">
+        <div className="min-h-screen flex items-center justify-center bg-anthropic-bg text-anthropic-text p-8">
           <div className="max-w-md">
             <h1 className="text-2xl font-serif mb-4">Something went wrong</h1>
             <p className="font-sans mb-4">The application encountered an unexpected error.</p>
-            <pre className="bg-gray-200 p-4 rounded text-xs overflow-auto mb-4">
+            <pre className="bg-anthropic-tint p-4 rounded text-xs overflow-auto mb-4">
               {this.state.error?.message}
             </pre>
             <button 
               onClick={() => window.location.reload()}
-              className="px-4 py-2 bg-[#D97757] text-white rounded hover:opacity-90 transition-opacity"
+              className="px-4 py-2 bg-anthropic-accent text-white rounded hover:opacity-90 transition-opacity"
             >
               Reload Page
             </button>

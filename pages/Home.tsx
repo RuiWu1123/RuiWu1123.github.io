@@ -8,12 +8,10 @@ const AWARDS = [
   {
     name: 'Paul Robeson Scholar',
     detail: 'Rutgers University, 2026',
-    link: 'https://www.cs.rutgers.edu/news-events/highlights/highlight-item/celebrating-excellence-2026-paul-robeson-scholars',
   },
   {
     name: 'Novielli Prize',
     detail: 'Rutgers Department of Computer Science, 2026',
-    link: 'https://www.cs.rutgers.edu/news-events/highlights/highlight-item/celebrating-excellence-2026-rutgers-computer-science-department-awards',
   },
 ];
 
@@ -76,9 +74,7 @@ const Home: React.FC = () => (
       <ul className="mt-4 space-y-4 font-sans">
         {AWARDS.map((a) => (
           <li key={a.name}>
-            <a href={a.link} target="_blank" rel="noreferrer" className={`text-[16.5px] font-serif ${linkClass}`}>
-              {a.name}
-            </a>
+            <p className="text-[16.5px] font-serif">{a.name}</p>
             <p className="mt-0.5 text-[14px] leading-[1.5] text-anthropic-text/85">{a.detail}</p>
           </li>
         ))}

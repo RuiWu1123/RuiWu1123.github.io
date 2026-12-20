@@ -4,5 +4,4 @@ export interface Publication {
   authors: string[];
   venue: string;
   link: string;
-  github?: string;
 }

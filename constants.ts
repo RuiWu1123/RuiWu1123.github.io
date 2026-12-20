@@ -13,16 +13,14 @@ export const PUBLICATIONS: Publication[] = [
     title: "Reasoning over Precedents Alongside Statutes: Case-Augmented Deliberative Alignment for LLM Safety",
     authors: ["Can Jin*", "Rui Wu*", "Tong Che*", "Qixin Zhang", "Hongwu Peng", "Jiahui Zhao", "Zhenting Wang", "Wenqi Wei", "Ligong Han", "Zhao Zhang", "Yuan Cao", "Ruixiang Tang", "Dimitris N. Metaxas"],
     venue: "ACL 2026 Main Conference",
-    link: "https://arxiv.org/abs/2601.08000",
-    github: "https://github.com/Tang-Lab-Rutgers/CADA"
+    link: "https://arxiv.org/abs/2601.08000"
   },
   {
     id: 'outcome-aware-safety',
     title: "Read the Scene, Not the Script: Outcome-Aware Safety for LLMs",
     authors: ["Rui Wu", "Yihao Quan", "Zeru Shi", "Zhenting Wang", "Yanshu Li", "Ruixiang Tang"],
     venue: "NeurIPS 2025 ResponsibleFM Workshop",
-    link: "https://arxiv.org/abs/2510.04320",
-    github: "https://github.com/RuiWu1123/Outcome-Aware-Safety-for-LLMs"
+    link: "https://arxiv.org/abs/2510.04320"
   }
 ];
 

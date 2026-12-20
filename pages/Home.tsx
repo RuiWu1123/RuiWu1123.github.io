@@ -55,14 +55,6 @@ const Home: React.FC = () => (
                   </a>
                 </>
               )}
-              {pub.github && (
-                <>
-                  {' · '}
-                  <a href={pub.github} target="_blank" rel="noreferrer" className={linkClass}>
-                    code
-                  </a>
-                </>
-              )}
             </p>
           </div>
         ))}

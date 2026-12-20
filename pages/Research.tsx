@@ -10,7 +10,7 @@ const DIRECTIONS = [
   },
   {
     title: 'Signals as a training target',
-    text: 'Train models so that their reasoning and self-reports better reflect what they actually do. Prior work shows that CoT monitorability can be improved through training and that models can be trained to report their own behavior; I want to study the supervision for this training and how far it generalizes.',
+    text: 'Train models so that their reasoning and self-reports better reflect what they actually do. Prior work shows that CoT monitorability can be improved through training and that models can be trained to report their own behavior; next I want to study when a model has privileged access to its own states, how to elicit it, and how to use it for self-report.',
   },
   {
     title: 'Signals as monitors',
